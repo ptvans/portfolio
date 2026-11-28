@@ -1,0 +1,33 @@
+/* ColorBrewer page: builds on the About page's column and type. */
+
+.colorbrewer-preview {
+  margin-bottom: 56px;
+}
+
+.colorbrewer-preview a {
+  display: block;
+}
+
+.colorbrewer-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid rgba(128, 128, 128, 0.3);
+}
+
+.about-block p + p {
+  margin-top: 16px;
+}
+
+.about-block .colorbrewer-cta {
+  font-weight: 600;
+  color: var(--link-text);
+}
+
+.colorbrewer-credit {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--body-text);
+  margin-bottom: 40px;
+}
