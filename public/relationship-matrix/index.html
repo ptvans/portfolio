@@ -226,7 +226,7 @@
     <p class="lede">
       What we look for in a partner tends to sort along two tensions: whether we are seeking
       <b>safety</b> or <b>growth</b> (how much fear is steering), and whether the need is
-      <b>spiritual</b> or <b>practical</b>. Add money as a third dimension and every position splits in two.
+      <b>spiritual</b> or <b>practical</b>.
     </p>
   </header>
 
@@ -410,7 +410,7 @@
   /* ----------------------------------------------------------------- state */
 
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const VIEW3D = { yaw: 0.62, pitch: 0.38 };
+  const VIEW3D = { yaw: 0.62 - Math.PI / 2, pitch: 0.38 }; // turned 90° so it faces left
   const st = {
     dim: 2, money: 'A', selected: null,
     t: 0, m: 0,                      // animated: 0→1 dimension, 0(A)→1(B) money
@@ -783,11 +783,9 @@
         <h3>At its best</h3>${chips(m.light, 'light')}
         <h3>At its worst</h3>${chips(m.shadow, 'shadow')}
         <h3>Where each position lands</h3>
-        <ul class="list">${VARIANTS.filter(v => v.m === st.money).map(v => listItem(v.id, v.name, v.color, v.base.name)).join('')}</ul>
-        <p class="note">Hollow rings mark the 2D positions. Each dashed line shows how this money attitude pulls a position — toward fear or growth, the material or the spiritual.</p>`;
+        <ul class="list">${VARIANTS.filter(v => v.m === st.money).map(v => listItem(v.id, v.name, v.color, v.base.name)).join('')}</ul>`;
     } else {
-      html = `<span class="eyebrow">How to read it</span>
-        <h2>Two tensions</h2>
+      html = `<h2>Two tensions</h2>
         <div class="axis-key">
           <b>Safety ↔ Growth</b><span>How much fear is steering. Safety guards against loss; growth reaches for more.</span>
           <b>Practical ↔ Spiritual</b><span>Material needs and logistics versus meaning, being known, becoming.</span>
