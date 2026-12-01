@@ -62,6 +62,9 @@ function Home({ theme, toggleTheme }) {
             <li>
               <Link to="/case-study/app-performance">Facebook: Make the Mobile Apps Faster</Link>
             </li>
+            <li>
+              <Link to="/case-study/desktop-health">Desktop Health: Help Dentists and Dental Labs Go Digital</Link>
+            </li>
             <li className="case-studies-more">
               (More available upon request...)
             </li>
