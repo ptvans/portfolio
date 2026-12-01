@@ -8,7 +8,11 @@
     { "source": "/protos", "destination": "/protos/", "permanent": true },
     { "source": "/huebrew", "destination": "/huebrew/", "permanent": true },
     { "source": "/relationship-matrix", "destination": "/relationship-matrix/", "permanent": true },
-    { "source": "/why-is-the-sky-blue", "destination": "/why-is-the-sky-blue/", "permanent": true }
+    { "source": "/why-is-the-sky-blue", "destination": "/why-is-the-sky-blue/", "permanent": true },
+    { "source": "/pipeline", "destination": "/pipeline/", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/pipeline/:path*", "destination": "/pipeline/index.html" }
   ],
   "headers": [
     {
@@ -17,6 +21,10 @@
     },
     {
       "source": "/protos/assets/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    },
+    {
+      "source": "/pipeline/assets/(.*)",
       "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
     }
   ]

@@ -80,6 +80,9 @@ function Home({ theme, toggleTheme }) {
             <li>
               <a href="./why-is-the-sky-blue/">Why Is the Sky Blue? A Step-by-Step Animated Explainer</a>
             </li>
+            <li>
+              <a href="./pipeline/">MPS Pipeline Triage: Diagnosing Media Pipeline Failures at Netflix</a>
+            </li>
           </ul>
         </section>
 
