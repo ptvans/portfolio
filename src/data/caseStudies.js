@@ -467,6 +467,220 @@ export const caseStudies = {
         ]
       }
     ]
+  },
+  'desktop-health': {
+    title: 'Help Dentists and Dental Labs Go Digital',
+    subtitle: 'Desktop Health',
+    sections: [
+      {
+        id: 'context',
+        title: 'Context',
+        content: [
+          {
+            type: 'heading',
+            value: 'Context'
+          },
+          {
+            type: 'text',
+            value: 'One platform for ordering, designing and making dental appliances...',
+            italic: true
+          },
+          {
+            type: 'text',
+            value: 'Desktop Health makes 3D printers and materials for dentistry. Printers alone don\'t change how a practice works. The goal was bigger: enable dental labs and practitioners to easily adopt digital workflows.'
+          },
+          {
+            type: 'text',
+            value: 'We built Desktop Labs to connect every step. A clinic scans the patient and sends an order. Desktop Labs designs the crown, guard or model. The clinic either receives the design and prints it in house, or Desktop Labs fabricates the appliance and ships it back, ready to give to the patient.'
+          },
+          {
+            type: 'image',
+            src: `${process.env.PUBLIC_URL}/images/case-studies/desktop-health/digital-workflow.jpg`,
+            alt: 'Digital dental workflow: scan, order, design, print or fabricate, deliver to the patient',
+            caption: 'From scan to patient: design and fabrication as a service'
+          },
+          {
+            type: 'text',
+            value: 'I led product and design. I defined the product requirements, ran stories and sprints with our engineering team in Ukraine, designed the clinician, design services and lab apps, built the design system and component libraries, and managed UX research. I worked alongside a strategy lead and an engineering lead.'
+          }
+        ]
+      },
+      {
+        id: 'problem',
+        title: 'Problem',
+        content: [
+          {
+            type: 'heading',
+            value: 'Problem'
+          },
+          {
+            type: 'text',
+            value: 'This is a marketplace with three sides: clinicians (dentists and orthodontists), designers (people and AI design), and fabrication (technicians and lab operators). We interviewed clinicians and lab operators to find the gaps in their digital workflows.'
+          },
+          {
+            type: 'text',
+            value: 'Clinicians kept asking the same question: "Where\'s my order? Is it being worked on?"'
+          },
+          {
+            type: 'list',
+            items: [
+              'There was no single source of truth. Information was scattered.',
+              'Clinicians emailed digital scans to labs by hand.',
+              'They chased orders across phone, fax, email, file sharing and portals.'
+            ]
+          },
+          {
+            type: 'text',
+            value: 'Lab operators had a different problem: too much demand.'
+          },
+          {
+            type: 'list',
+            items: [
+              'Capacity was the key constraint.',
+              'Specialized roles, like the "denture person," were hard to staff.',
+              'Workflows were manual, analog and untracked, with limited quality control.'
+            ]
+          }
+        ]
+      },
+      {
+        id: 'approach',
+        title: 'Approach',
+        content: [
+          {
+            type: 'heading',
+            value: 'Approach'
+          },
+          {
+            type: 'text',
+            value: 'We mapped the clinician\'s journey from the first appointment through design and fabrication, and marked each handoff between the clinic, design and fabrication.'
+          },
+          {
+            type: 'image',
+            src: `${process.env.PUBLIC_URL}/images/case-studies/desktop-health/journey-map.jpg`,
+            alt: 'Journey maps of the clinician pre-journey and the Desktop Labs platform',
+            caption: 'Mapping the clinician journey and each handoff on the platform'
+          },
+          {
+            type: 'text',
+            value: 'From there I wrote requirements for two apps that share one order record. The Clinician UI covers patients, the product menu, order creation, design review, payments and shipping. The Lab UI covers order ownership, file management, communications, issues and exceptions, and shipping.'
+          }
+        ]
+      },
+      {
+        id: 'solution',
+        title: 'Solution',
+        content: [
+          {
+            type: 'heading',
+            value: 'Solution'
+          },
+          {
+            type: 'text',
+            value: 'Ordering starts with what the patient needs, not a form. The clinician picks a treatment by sight: restorations, splints and nightguards, models, trays and more. Then they mark the affected teeth on a tooth chart and set material, shade and fit.'
+          },
+          {
+            type: 'image',
+            src: `${process.env.PUBLIC_URL}/images/case-studies/desktop-health/ordering-select-treatment.png`,
+            alt: 'New order: select a treatment, with restorations, splint and nightguard, models and trays',
+            caption: 'A new order starts with picking the treatment'
+          },
+          {
+            type: 'text',
+            value: 'Next, we answered "Where\'s my order?" before anyone had to ask. Every order shows its stage and an estimated completion time, from ordered, to being produced, to ready for review.'
+          },
+          {
+            type: 'image',
+            src: `${process.env.PUBLIC_URL}/images/case-studies/desktop-health/order-status.png`,
+            alt: 'Order status on a phone: your digital design is being produced, with estimated completion time and order details',
+            caption: 'Order status in real time, with an estimated completion time'
+          },
+          {
+            type: 'text',
+            value: 'When the design is ready, the clinician reviews it in 3D, including contact and thickness maps, and either accepts it or sends it back for changes.'
+          },
+          {
+            type: 'image',
+            src: `${process.env.PUBLIC_URL}/images/case-studies/desktop-health/review-design.png`,
+            alt: 'Design review with occlusal, distal-lingual and mesial views and accept or send back buttons',
+            caption: 'Review the design, then accept it or send it back'
+          },
+          {
+            type: 'text',
+            value: 'On the lab side, every case has an owner, a due date, a production status and an activity log. Scans, notes and attachments live with the order. When something is missing, the lab opens an issue with the customer to request information or a new scan, instead of picking up the phone.'
+          },
+          {
+            type: 'image',
+            src: `${process.env.PUBLIC_URL}/images/case-studies/desktop-health/lab-view.png`,
+            alt: 'Lab view of a case with workflow owner, due date, order information, digital scans and activity',
+            caption: 'The lab view: one record per case, with its full history'
+          }
+        ]
+      },
+      {
+        id: 'impact',
+        title: 'Impact',
+        content: [
+          {
+            type: 'heading',
+            value: 'Impact'
+          },
+          {
+            type: 'text',
+            value: 'We designed and built a complex, multi-sided marketplace platform in six months, and it went live in production.'
+          },
+          {
+            type: 'text',
+            value: '[Add results if you have them: orders placed, labs or practices onboarded, turnaround time.]'
+          },
+          {
+            type: 'text',
+            value: 'What clinicians said:'
+          },
+          {
+            type: 'list',
+            items: [
+              '"This is so clear and easy to use."',
+              '"I can see my order status in real time."',
+              '"I can chat with the order technician."'
+            ]
+          },
+          {
+            type: 'text',
+            value: 'What lab operators said:'
+          },
+          {
+            type: 'list',
+            items: [
+              '"This is going to be huge for efficiency."',
+              '"We are going to get all of our labs to implement this digital workflow. We\'ll get better metrics and quality control."'
+            ]
+          }
+        ]
+      },
+      {
+        id: 'insights',
+        title: 'Insights',
+        content: [
+          {
+            type: 'heading',
+            value: 'Insights'
+          },
+          {
+            type: 'list',
+            items: [
+              'Own the lab. To run modern digital workflows, manage quality and control margins, the digital dental service provider has to own the labs.',
+              'Settings beat customization. Branded, pre-validated settings, like a named style of occlusal guard or a lab\'s preferred crown, simplify the product line and reduce production complexity.',
+              'Real-time beats follow-up. Live status and chat build confidence and cut lost details between doctors and labs.',
+              'Trust reduces work. Once a doctor trusts a lab, they need to communicate less and review less.',
+              'Open data wins. Proprietary software and expensive subscriptions hold the industry back. The winner will push everyone to integrate or open their data formats.',
+              'The clinic is not an office. Doctors have their own learned patterns, and the hardware is physical: rolling computers, touchscreens, standing and sitting. Standard design patterns don\'t always hold.',
+              'Doctors want the right product, not a process. Offering both analog and digital-print products makes it more likely a lab becomes the doctor\'s primary lab.',
+              'Start with high-demand products. Occlusal guards, clear aligners and dentures are good entry points. One surprise: dentures are often lost at hospitals.'
+            ]
+          }
+        ]
+      }
+    ]
   }
 };
-
