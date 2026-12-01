@@ -631,10 +631,6 @@ export const caseStudies = {
           },
           {
             type: 'text',
-            value: '[Add results if you have them: orders placed, labs or practices onboarded, turnaround time.]'
-          },
-          {
-            type: 'text',
             value: 'What clinicians said:'
           },
           {
